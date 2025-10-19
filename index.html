@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Proyecto</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="formulario-box">
+    <div class="title">ACCESO AL SISTEMA</div> 
+    
+    <div class="cuerpo-formulario"> 
+        <div class="contenedor">
+            <label id="cuit">C.U.I.T</label>
+            <input type="text" name="cuit" id="cuit-box" required>
+        </div>
+        <div class="contenedor">
+            <label id="contraseña">Contraseña</label>
+            <input type="password" name="contraseña" id="contra-box" required>
+        </div>
+        <div>
+            <div class="grupo-botones">
+            <button type="button" class="opcion-contra-btn" onclick="OlvidoContra()">Olvide mi contraseña</button>
+            <button type="button" class="opcion-contra-btn" onclick="CambioContra()">Cambiar contraseña</button>
+            <button type="submit" name="access-btn" id="access-btn">ACCEDER</button>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="js/main.js"></script>
+</body>
+</html>
